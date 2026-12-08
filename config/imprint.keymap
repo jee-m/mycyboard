@@ -122,7 +122,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "DT_SCR_CAP_MAC";
             #binding-cells = <0>;
-            bindings = <&kp LC(LEFT_ARROW)>, <&kp LC(LA(M))>, <&kp LS(LG(N3))>;
+            bindings = <&kp LC(LEFT_ARROW)>, <&kp LC(LA(M))>, <&kp LS(LG(N5))>;
 
             tapping-term-ms = <300>;
         };
